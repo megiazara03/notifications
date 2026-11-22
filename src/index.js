@@ -48,7 +48,7 @@ async function enviar(para, { asunto, texto, html }) {
 app.get('/health', async (req, res) => {
   try {
     await transporte.verify();
-    res.json({ status: 'ok', servicio: 'notifications', smtp: 'ok' });
+    res.json({ status: 'ok', servicio: 'notifications', smtp: 'ok' ,demo:'pipeline' });
   } catch (err) {
     log.error(`Health: sin conexión al SMTP: ${err.message}`);
     res.status(503).json({ status: 'error', servicio: 'notifications', smtp: 'sin conexión' });
