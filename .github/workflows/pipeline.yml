@@ -219,7 +219,7 @@ jobs:
               curl -fsSL https://get.docker.com | sudo sh
               sudo systemctl enable --now docker
             fi
-            sudo docker pull topicos2025/entradasya-
+            sudo docker pull topicos2025/entradasya-notifications:latest
             sudo docker rm -f entradasya-notifications || true
-            sudo docker run -d --name entradasya-notifications --restart unless-stopped -p 3005:3005 topicos2025/entradasya-
+            sudo docker run -d --name entradasya-notifications --restart unless-stopped -p 3005:3005 topicos2025/entradasya-notifications:latest
           EOF
