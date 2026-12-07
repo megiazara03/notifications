@@ -1,4 +1,4 @@
-# Stage 1: Install production dependencies
+﻿# Stage 1: Install production dependencies
 FROM node:20-alpine AS builder
 # Stage 1: Install production dependencies
 FROM node:20-alpine AS deps
@@ -18,4 +18,3 @@ COPY src ./src
 EXPOSE 3005
 CMD ["src/index.js"]
 
-MAINTAINER test-error
